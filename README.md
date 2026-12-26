@@ -5,6 +5,7 @@ Small, free and open source apps for the Mac. Pick one, copy its line into the T
 | | App | Needs | Install |
 |---|---|---|---|
 | <img src="icons/duolight.svg" width="56" alt=""> | **[DuoLight](https://github.com/alkekengi/duolight)**<br>Dark mode for one app, light mode for the rest. | macOS 14 | `brew install --cask alkekengi/tap/duolight` |
+| <img src="icons/linjal.svg" width="56" alt=""> | **[Linjal](https://github.com/alkekengi/linjal)**<br>Rulers and guides on top of any Mac app. | macOS 13 | `brew install --cask alkekengi/tap/linjal` |
 
 All of them need a Mac with Apple silicon.
 
