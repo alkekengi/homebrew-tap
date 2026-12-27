@@ -1,6 +1,6 @@
 cask "duolight" do
-  version "0.1.0"
-  sha256 "63d95ebf4fbb39dcb78055d56fc69a24cae0e0f0100c102a814e2fa1bf6e4f44"
+  version "0.1.1"
+  sha256 "71ed179446e81cc2a6b4b8af4e9c44ab101af1280fc1815c7e27a8d574029bf9"
 
   url "https://github.com/alkekengi/duolight/releases/download/v#{version}/DuoLight-#{version}.zip"
   name "DuoLight"
